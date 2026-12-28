@@ -1,6 +1,6 @@
-# Práctica 2 - Intérprete de comnados (con comandos)
+# Práctica 1 - Intérprete de comandos
 
-Este proyecto es la implementación de la práctica 1 del libro de Java: https://elartedeprogramar.net
+Este proyecto es la implementación de la práctica 1 del libro [*Guía Javañol*](https://ramonarnau.com/libros/guia-javaniol).
 
 ## Requisitos de la práctica
 

@@ -1,6 +1,6 @@
-# Práctica 2 - Hundir la Float (con comandos)
+# Práctica 2 - Hundir la flota (con comandos)
 
-Este proyecto es la implementación de la práctica 2 del libro de Java: https://elartedeprogramar.net
+Este proyecto es la implementación de la práctica 2 del libro [*Guía Javañol*](https://ramonarnau.com/libros/guia-javaniol).
 
 ## Requisitos de la práctica
 
